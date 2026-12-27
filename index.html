@@ -1,50 +1,366 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Billiards ROI</title>
-  <meta name="description" content="Billiards ROI is a local-only pool ledger for league and tournament players. No account. No server.">
-  <style>
-    :root { --felt: #15803D; --ink: #142018; --muted: #4b5b50; --card: #ffffff; --bg: #f2f2f7; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
-    header, main, footer { width: min(880px, calc(100% - 32px)); margin: 0 auto; }
-    header { padding: 48px 0 16px; }
-    .mark { color: var(--felt); font-weight: 800; letter-spacing: 0.12em; font-size: 13px; }
-    h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.05; margin: 8px 0 12px; }
-    p { color: var(--muted); }
-    .card { background: var(--card); border-radius: 16px; padding: 20px; margin: 12px 0; }
-    a { color: var(--felt); }
-    nav { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
-    footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Billiards ROI — Track your pool costs, winnings, scores, and cues</title>
+<meta name="description" content="Billiards ROI is a pool app that tracks what leagues and tournaments cost, what you cash, shot-by-shot scores, your cues, and the halls you play. No account, no ads.">
+<link rel="canonical" href="https://billiardsroi.com/">
+<meta name="theme-color" content="#0B2416">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Billiards ROI">
+<meta property="og:title" content="Billiards ROI — Track your pool costs, winnings, scores, and cues">
+<meta property="og:description" content="Know if pool is paying off. Track leagues and tournaments, score rack by rack, and manage your cues and practice.">
+<meta property="og:url" content="https://billiardsroi.com/">
+<meta property="og:image" content="https://billiardsroi.com/assets/feature-graphic-1024x500.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Billiards ROI: Track your pool costs, winnings, scores, and cues.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Billiards ROI — Track your pool costs, winnings, scores, and cues">
+<meta name="twitter:description" content="Know if pool is paying off. Track leagues and tournaments, score rack by rack, and manage your cues and practice.">
+<meta name="twitter:image" content="https://billiardsroi.com/assets/feature-graphic-1024x500.png">
+
+<link rel="preload" href="/assets/fonts/Poppins-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Billiards ROI","applicationCategory":"SportsApplication","operatingSystem":"iOS, Android","description":"Track your pool costs, winnings, scores, and cues.","url":"https://billiardsroi.com/","image":"https://billiardsroi.com/assets/icon-512.png","author":{"@type":"Organization","name":"Machine Creations"}}
+</script>
 </head>
 <body>
-  <header>
-    <div class="mark">BILLIARDS ROI</div>
-    <h1>Know if pool is paying off.</h1>
-    <p>Track entry fees, Calcuttas, ring games, travel, and cashes. See season net, ROI, and cash rate. Everything stays on your phone.</p>
-    <nav>
-      <a href="privacy/">Privacy</a>
-      <a href="terms/">Terms</a>
-      <a href="support/">Support</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/icon-192.png" width="34" height="34" alt=""><span>Billiards ROI</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#screens">Screenshots</a>
+      <a href="#how">How it works</a>
+      <a href="#plans">Plans</a>
     </nav>
-  </header>
-  <main>
-    <section class="card">
-      <h2>Built for league and tournament players</h2>
-      <p>Log APA, BCA, USAPL, TAP, VNEA, and in-house nights. Record tournaments with side action and travel. Keep Cue Arsenal and Practice &amp; Lessons separate from event ROI.</p>
-    </section>
-    <section class="card">
-      <h2>Local only</h2>
-      <p>No account and no Billiards ROI server. Backup and restore use a <code>.billiardsroibackup</code> file you control. Subscriptions are sold by Apple or Google.</p>
-    </section>
-    <section class="card">
-      <h2>Free, Pro, and Scoring</h2>
-      <p>The free plan covers the current season and up to 15 events. A league season counts as one event. Pro unlocks analytics, budgets, planner, and export. Scoring unlocks rack-by-rack match sheets.</p>
-    </section>
-  </main>
-  <footer>© 2026 Machine Creations</footer>
+  </div>
+</header>
+
+<main id="main">
+
+<div class="hero">
+  <div class="wrap">
+    <div class="hero-art">
+      <img src="/assets/icon-512.png" width="340" height="340" alt="Billiards ROI app icon: an 8-ball with a gold cue on green felt" fetchpriority="high">
+    </div>
+    <div>
+      <h1>Billiards ROI</h1>
+      <span class="bar" aria-hidden="true"></span>
+      <p class="tag">Track your pool costs, winnings, scores, and cues.</p>
+
+      <!--
+        STORE LINKS — both listings are coming soon, so these are plain <span>s
+        with no dead links. When a listing is live, replace its <span> with the matching <a>.
+      -->
+      <div class="stores">
+        <span class="store is-soon" role="img" aria-label="App Store — coming soon"><small>Coming soon</small><b>App Store</b></span>
+        <span class="store is-soon" role="img" aria-label="Google Play — coming soon"><small>Coming soon</small><b>Google Play</b></span>
+      </div>
+
+      <ul class="trust">
+        <li>No account needed</li>
+        <li>No ads</li>
+        <li>Data stays on your device</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">What it does</span>
+      <h2>Your whole pool life, in one app.</h2>
+      <p class="lead">Other apps track your scores. Billiards ROI also tracks your bottom line, so you can see whether leagues and tournaments are paying off.</p>
+    </div>
+
+    <article class="feat">
+      <div>
+        <span class="eyebrow">Money &amp; ROI <span class="pill free">Free to start</span></span>
+        <h3>Know what a night really cost.</h3>
+        <p>Log a league night, tournament, or other event in seconds. Billiards ROI adds up what went out and what came in, then shows the net.</p>
+        <ul class="ticks">
+          <li>Entry fees, Calcuttas, ring games, money matches, travel, and cashes on every event</li>
+          <li>Event net and ROI, plus season net, ROI, and cash rate on the dashboard</li>
+          <li>APA, BCA, USAPL, TAP, VNEA, and in-house league seasons</li>
+          <li>Analytics and budgets with alerts to spot where money leaks out <span class="pill">Pro</span></li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="/assets/shots/06-event-roi-390.webp" width="390" height="844" alt="Event detail showing event net, ROI, and money in and out"></div>
+        <div class="phone"><img src="/assets/shots/01-dashboard-390.webp" width="390" height="844" alt="Dashboard showing season net, ROI, and cash rate"></div>
+      </div>
+    </article>
+
+    <article class="feat flip">
+      <div>
+        <span class="eyebrow">Scoring &amp; analytics <span class="pill">Scoring</span></span>
+        <h3>Score every rack, shot by shot.</h3>
+        <p>Tap the balls you pocketed in Ball Tray, or aim on Table View. The match sheet works out the rack result and win type, and the stats build up as you play.</p>
+        <ul class="ticks">
+          <li>Ball Tray and Table View for 8-ball, 9-ball, 10-ball, and other games</li>
+          <li>APA, BCA, and FargoRate scoring modes</li>
+          <li>Automatic rack scoring, run-outs, break-and-runs, safeties, and fouls</li>
+          <li>Share a match sheet as a PDF</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="/assets/shots/02-ball-tray-390.webp" width="390" height="844" alt="Ball Tray scoring screen with pocketed balls and shot types"></div>
+        <div class="phone"><img src="/assets/shots/08-table-view-390.webp" width="390" height="844" alt="Table View scoring screen with balls on a 9-foot table"></div>
+      </div>
+    </article>
+
+    <article class="feat">
+      <div>
+        <span class="eyebrow">Cue Arsenal</span>
+        <h3>Keep your cues straight.</h3>
+        <p>Track playing, break, and jump cues, shafts, tips, and cases, with what you paid and what each cue has cost you.</p>
+        <ul class="ticks">
+          <li>Active and retired items, grouped by type</li>
+          <li>Buy price plus re-tipping and shaft-cleaning logs</li>
+          <li>Cost per match, so you can see what a cue has really cost you</li>
+          <li>Season and lifetime gear totals, kept out of event ROI</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="/assets/shots/05-arsenal-390.webp" width="390" height="844" alt="Cue Arsenal list with cost per match"></div>
+      </div>
+    </article>
+
+    <article class="feat flip">
+      <div>
+        <span class="eyebrow">Halls, tables &amp; cloth</span>
+        <h3>See where you play, and on what.</h3>
+        <p>Save the pool halls, table sizes, brands, and cloth you play on, then compare results across them.</p>
+        <ul class="ticks">
+          <li>Home hall plus travel rooms, with table size, brand, and cloth</li>
+          <li>ROI by hall, format, table size, table brand, and cloth <span class="pill">Pro</span></li>
+          <li>Local versus travel results</li>
+          <li>Add your own halls and table notes</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="/assets/shots/04-halls-390.webp" width="390" height="844" alt="Pool halls screen with table size, brand, and cloth"></div>
+        <div class="phone"><img src="/assets/shots/03-analytics-390.webp" width="390" height="844" alt="Analytics with money leaks and ROI by table and cloth"></div>
+      </div>
+    </article>
+
+    <article class="feat">
+      <div>
+        <span class="eyebrow">Leagues, practice &amp; planner <span class="pill">Pro planner</span></span>
+        <h3>Plan the season, then compare it to real life.</h3>
+        <p>Sketch leagues and tournaments before they happen. Log practice drills between events. When the night is over, enter what actually happened and see how the plan held up.</p>
+        <ul class="ticks">
+          <li>League seasons with weekly dues, points, and first-half / second-half splits</li>
+          <li>Practice drills such as 9-Ball Ghost, Fargo 10-Rack, Line Up, and break-and-run streaks</li>
+          <li>Planned tournaments with expected earnings, travel, and fees</li>
+          <li>Projected spend and net next to what you actually logged</li>
+        </ul>
+      </div>
+      <div class="shots">
+        <div class="phone"><img src="/assets/shots/09-leagues-390.webp" width="390" height="844" alt="Leagues screen with APA and BCA seasons"></div>
+        <div class="phone"><img src="/assets/shots/10-practice-390.webp" width="390" height="844" alt="Practice drills with recent scores"></div>
+      </div>
+    </article>
+
+    <div class="mini">
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
+        <h3>Export reports <span class="pill">Pro</span></h3>
+        <p>Make a PDF or a full-ledger CSV for any date range, handy for taxes or your own records. The optional AI Coaching Report builds a summary of your scores, cues, halls, and player profile that you can paste into the AI chat you like.</p>
+      </div>
+      <div class="card">
+        <div class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div>
+        <h3>Backup &amp; restore <span class="pill free">Free</span></h3>
+        <p>Save a <code>.billiardsroibackup</code> file to Files, Drive, or anywhere you like, and restore it on a new phone. You can merge it with what's already there or replace it. The file goes where you put it, never to a Billiards ROI server.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="screens" class="dark">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Screenshots</span>
+      <h2>A look inside.</h2>
+      <p class="lead">Sample screens from the app, shown with sample data.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="gal-wrap">
+      <div class="gal" id="gal" tabindex="0" aria-label="App screenshots, scroll sideways">
+        <figure><div class="phone"><img src="/assets/shots/01-dashboard-390.webp" width="390" height="844" alt="Dashboard"></div><figcaption><b>Dashboard</b>Season net, ROI, and cash rate</figcaption></figure>
+        <figure><div class="phone"><img src="/assets/shots/06-event-roi-390.webp" width="390" height="844" alt="Event ROI"></div><figcaption><b>Event ROI</b>Money in and out for one event</figcaption></figure>
+        <figure><div class="phone"><img src="/assets/shots/09-leagues-390.webp" width="390" height="844" alt="Leagues"></div><figcaption><b>Leagues</b>APA and BCA seasons, with weekly results</figcaption></figure>
+        <figure><div class="phone"><img src="/assets/shots/02-ball-tray-390.webp" width="390" height="844" alt="Ball Tray"></div><figcaption><b>Ball Tray</b>Tap each ball you pocketed</figcaption></figure>
+        <figure><div class="phone"><img src="/assets/shots/08-table-view-390.webp" width="390" height="844" alt="Table View"></div><figcaption><b>Table View</b>Tap a ball to aim, tap again to pocket</figcaption></figure>
+        <figure><div class="phone"><img src="/assets/shots/03-analytics-390.webp" width="390" height="844" alt="Analytics"></div><figcaption><b>Analytics</b>Net trend, leaks, and ROI by table</figcaption></figure>
+        <figure><div class="phone"><img src="/assets/shots/05-arsenal-390.webp" width="390" height="844" alt="Cue Arsenal"></div><figcaption><b>Cue Arsenal</b>Cues, cost per match, and gear totals</figcaption></figure>
+        <figure><div class="phone"><img src="/assets/shots/04-halls-390.webp" width="390" height="844" alt="Pool halls"></div><figcaption><b>Pool halls</b>Tables, brands, and cloth</figcaption></figure>
+        <figure><div class="phone"><img src="/assets/shots/07-planner-390.webp" width="390" height="844" alt="Planner"></div><figcaption><b>Planner</b>Projected spend next to what you logged</figcaption></figure>
+        <figure><div class="phone"><img src="/assets/shots/10-practice-390.webp" width="390" height="844" alt="Practice"></div><figcaption><b>Practice</b>Drills kept out of event ROI</figcaption></figure>
+      </div>
+      <div class="arrows"><button type="button" id="prev" aria-label="Previous screenshots">&larr;</button><button type="button" id="next" aria-label="Next screenshots">&rarr;</button></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">How it works</span>
+      <h2>See the whole app, start to finish.</h2>
+      <p class="lead">A walkthrough of Billiards ROI: seasons, scoring, cues, halls, and the money. No account is required, and the ledger stays on the phone.</p>
+    </div>
+    <ol class="how-steps">
+      <li>
+        <span class="how-num">1</span>
+        <div>
+          <h3>Log the night</h3>
+          <p>Add a league, tournament, or other event. Enter the entry fee, Calcuttas, ring games, travel, and what you cashed. A league season counts as one event.</p>
+        </div>
+      </li>
+      <li>
+        <span class="how-num">2</span>
+        <div>
+          <h3>Score the match</h3>
+          <p>Use Ball Tray or Table View to record each rack, or enter the match total. APA, BCA, and FargoRate modes keep the sheet in the format you play.</p>
+        </div>
+      </li>
+      <li>
+        <span class="how-num">3</span>
+        <div>
+          <h3>Read the season</h3>
+          <p>The dashboard shows season net, ROI, and cash rate. Cue Arsenal and Practice &amp; Lessons stay beside that total, not inside event ROI.</p>
+        </div>
+      </li>
+      <li>
+        <span class="how-num">4</span>
+        <div>
+          <h3>Plan, export, and back up</h3>
+          <p>Sketch upcoming leagues and tournaments, export a PDF or CSV when you want a report, and save a backup file you control. Restore can merge or replace.</p>
+        </div>
+      </li>
+    </ol>
+    <div class="how-shots">
+      <div class="phone"><img src="/assets/shots/01-dashboard-390.webp" width="390" height="844" alt="Dashboard with season net, ROI, and cash rate"></div>
+      <div class="phone"><img src="/assets/shots/02-ball-tray-390.webp" width="390" height="844" alt="Ball Tray scoring for a 9-ball rack"></div>
+    </div>
+  </div>
+</section>
+
+<section id="plans">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Plans</span>
+      <h2>Free to start. Upgrade when you want more.</h2>
+      <p class="lead">Billiards ROI works without an account or a purchase. Paid plans are optional subscriptions, billed monthly or yearly, each with a 1-week free trial.</p>
+    </div>
+    <div class="plans">
+      <div class="plan">
+        <h3>Free</h3>
+        <p class="for">Everything you need to start tracking.</p>
+        <p class="price">$0</p>
+        <ul class="ticks">
+          <li>Core tracking of events, earnings, and expenses</li>
+          <li>Current season, up to 15 events</li>
+          <li>A league season counts as one event</li>
+          <li>Cue Arsenal and Practice &amp; Lessons</li>
+          <li>Free backup and restore</li>
+        </ul>
+      </div>
+      <div class="plan">
+        <h3>Pro</h3>
+        <p class="for">The full money picture.</p>
+        <p class="price">$2.99 / month<span>$19.99 / year</span></p>
+        <ul class="ticks">
+          <li>Analytics</li>
+          <li>Budgets</li>
+          <li>The planner</li>
+          <li>Custom lines and dashboard customization</li>
+          <li>PDF and CSV export, including the AI Coaching Report</li>
+          <li>Every season, with no event cap</li>
+        </ul>
+      </div>
+      <div class="plan">
+        <h3>Scoring</h3>
+        <p class="for">For players who keep their own scores.</p>
+        <p class="price">$2.99 / month<span>$19.99 / year</span></p>
+        <ul class="ticks">
+          <li>Rack-by-rack and quick match scoring</li>
+          <li>Ball Tray and Table View</li>
+          <li>Scoring stats</li>
+          <li>Match-sheet sharing</li>
+        </ul>
+      </div>
+      <div class="plan best">
+        <span class="badge">Both in one</span>
+        <h3>Bundle</h3>
+        <p class="for">Pro and Scoring together.</p>
+        <p class="price">$4.99 / month<span>$29.99 / year</span></p>
+        <ul class="ticks">
+          <li>Everything in Pro</li>
+          <li>Everything in Scoring</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">US prices are shown here. The current price is shown in the App Store or Google Play before you buy, and it can vary by country. Each paid plan includes a 1-week free trial for new subscribers. Subscriptions renew automatically until you cancel in your store account. See the <a href="/terms/">Terms</a> for details.</p>
+  </div>
+</section>
+
+<section id="privacy" class="dark">
+  <div class="wrap priv">
+    <div>
+      <span class="eyebrow">Privacy</span>
+      <h2>Your numbers are your business.</h2>
+      <p class="lead">Billiards ROI keeps your events, money, and scores on your device. There's no account to create, no ads, and no tracking.</p>
+      <a class="btn" href="/privacy/">Read the privacy policy</a>
+    </div>
+    <ul>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Data stays on your device, not on a Billiards ROI server</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/><path d="M3 3l18 18"/></svg><span>No account or sign-up</span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><path d="M3 3l18 18"/></svg><span>No ads and no tracking</span></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="/"><img src="/assets/icon-192.png" width="34" height="34" alt=""><span>Billiards ROI</span></a>
+      <p style="margin-top:12px;max-width:34ch">Track your pool costs, winnings, scores, and cues.</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+    <small>&copy; 2026 Machine Creations. Billiards ROI is not affiliated with Apple, Google, or any billiards organization.</small>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var g=document.getElementById('gal');
+  function go(d){g.scrollBy({left:d*(g.clientWidth*0.7),behavior:'smooth'})}
+  var p=document.getElementById('prev'),n=document.getElementById('next');
+  if(g&&p&&n){p.addEventListener('click',function(){go(-1)});n.addEventListener('click',function(){go(1)})}
+})();
+</script>
 </body>
 </html>
