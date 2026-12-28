@@ -142,8 +142,7 @@ section{padding:72px 0;scroll-margin-top:1.25rem}
 .plan .ticks{margin-top:6px;font-size:.98rem}
 .plan .badge{align-self:flex-start;background:var(--green);color:var(--felt);font:700 .72rem var(--body);letter-spacing:.07em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:12px}
 .fine{margin-top:26px;color:var(--muted);font-size:.95rem;max-width:70ch}
-@media(min-width:620px){.plans{grid-template-columns:1fr 1fr}}
-@media(min-width:1000px){.plans{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:620px){.plans{grid-template-columns:1fr 1fr;max-width:760px}}
 
 /* privacy */
 .priv{display:grid;gap:26px;align-items:center}
