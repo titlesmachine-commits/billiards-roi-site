@@ -48,7 +48,7 @@ p{margin:0}
 .hero .wrap{display:grid;gap:36px;align-items:center}
 .hero-art{display:flex;justify-content:center;order:-1}
 .hero-art img{width:min(44vw,180px);border-radius:22%;box-shadow:0 30px 70px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.08)}
-.hero h1{font-size:clamp(2.6rem,12vw,5.2rem);color:#fff}
+.hero h1{font-size:clamp(2.05rem,8.6vw,3.55rem);color:#fff;overflow-wrap:break-word}
 .bar{display:block;width:84px;height:7px;border-radius:7px;background:var(--green);margin:18px 0 22px}
 .tag{font-size:clamp(1.15rem,4.4vw,1.55rem);line-height:1.4;color:#d7ebdd;font-weight:500;max-width:32ch}
 .stores{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
@@ -156,7 +156,8 @@ section{padding:72px 0;scroll-margin-top:1.25rem}
 /* footer */
 .foot{background:#07160e;color:#9fbfab;padding:48px 0 36px;font-size:.96rem}
 .foot .wrap{display:grid;gap:28px}
-.foot .brand{font-size:1.25rem}
+.foot .brand{font-size:1.25rem;align-items:flex-start}
+.foot .brand span{white-space:normal;line-height:1.2}
 .foot nav{display:flex;flex-wrap:wrap;gap:6px 22px}
 .foot a{color:#d7ebdd;text-decoration:none}.foot a:hover{color:var(--green);text-decoration:underline}
 .foot small{display:block;color:#6f8f7c;line-height:1.5}
